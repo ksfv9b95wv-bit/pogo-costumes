@@ -70,8 +70,8 @@
 [{"i":1,"n":"Bulbasaur","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.icon.png","d":240910},{"i":2,"n":"Ivysaur","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm2.icon.png","d":240910},{"i":3,"n":"Venusaur","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm3.icon.png","d":240910},{"i":4,"n":"Charmander","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm4.icon.png","d":240910},{"i":5,"n":"Charmeleon","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm5.icon.png","d":240910},{"i":6,"n":"Charizard","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm6.icon.png","d":240910},{"i":7,"n":"Squirtle","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.icon.png","d":240910},{"i":8,"n":"Wartortle","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm8.icon.png","d":240910},{"i":9,"n":"Blastoise","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.icon.png","d":240910},{"i":10,"n":"Caterpie","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm10.icon.png","d":250324},{"i":11,"n":"Metapod","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm11.icon.png","d":250324},{"i":12,"n":"Butterfree","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm12.icon.png","d":250324},{"i":25,"
 === data/dynamax_bp.json (208443 bytes)
 {"parse":{"title":"Dynamax (GO)","pageid":319324,"text":"<div class=\"mw-content-ltr mw-parser-output\" lang=\"en\" dir=\"ltr\"><figure class=\"mw-halign-right\" typeof=\"mw:File/Thumb\"><a href=\"/wiki/File:GO_Dynamax_Kanto_Starters.jpg\" class=\"mw-file-description\"><img src=\"https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/300px-GO_Dynamax_Kanto_Starters.jpg\" decoding=\"async\" loading=\"lazy\" width=\"300\" height=\"169\" class=\"mw-file-element\" srcset=\"https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/450px-GO_Dynamax_Kanto_Starters.jpg 1.5x, https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/600px-GO_Dynamax_Kanto_Starters.jpg 2x\" data-file-width=\"1920\" data-file-height=\"1080\" /></a><figcaption>Promotional artwork of Dynamax from <a href=\"/wiki/Pok%C3%A9mon_GO\" title=\"Pokémon GO\">Pokémon GO</a></figcaption></figure>\n<p><b><a href=\"/wiki/Dynamax\" title=\"Dynamax\">Dynamax</a></b> is a temporary transformation that Pokémon can undergo. Dynamax was introduced to <a href=\"/wiki/Pok%C3%A9mon_GO\" title=\"Pokémon GO\">Pokémon GO</a> on September 4, 2024. Like in the <a href=\"/wiki/Core_series\" title=\"Core series\">core series</a>, Dynamax grants Pokémon tremendous strength and size and allows them to use powerful moves called <a href=\"/wiki/Max_Move_(GO)\" title=\"Max Move (GO)\">Max Moves</a>. Unlike the core series, only Pokémon caught
-=== data/events.json (51348 bytes)
-[{"eventID":"clefable-super-mega-raid-day-2026","name":"Clefable Super Mega Raid Day","eventType":"raid-day","heading":"Raid Day","link":"https://leekduck.com/events/clefable-super-mega-raid-day-2026/","image":"https://cdn.leekduck.com/assets/img/events/clefable-super-mega-raid-day-2026.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"twilight-wishes-2026","name":"Twilight Wishes","eventType":"event","heading":"Event","link":"https://leekduck.com/events/twilight-wishes-2026/","image":"https://cdn.leekduck.com/assets/img/events/twilight-wishes-2026.jpg?v2","start":"2026-11-24T10:00:00.000","end":"2026-11-30T20:00:00.000","extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"max-mondays-2026-11-30","name":"Dynamax Cryogonal during Max Monday","eventType":"max-mondays","heading":"Max Mondays","link":"https://leekduck.com/events/max-mondays-2026-11-30/","image":"https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg","start":"2026-11-30T06:00:00.000","end":"2026-11-30T21:00:00.000","extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"season-24-twilight-trails","name":"Twilight Trails","eventType":"season","heading":"Season","link":"https://leekduck.com/events/season-24-twilight-trails/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-09-08-season-24-twilight-trails/season-24-twilight-trails.jpg","start":"2026-0
+=== data/events.json (50965 bytes)
+[{"eventID":"twilight-wishes-2026","name":"Twilight Wishes","eventType":"event","heading":"Event","link":"https://leekduck.com/events/twilight-wishes-2026/","image":"https://cdn.leekduck.com/assets/img/events/twilight-wishes-2026.jpg?v2","start":null,"end":null,"extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"max-mondays-2026-11-30","name":"Dynamax Cryogonal during Max Monday","eventType":"max-mondays","heading":"Max Mondays","link":"https://leekduck.com/events/max-mondays-2026-11-30/","image":"https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"season-24-twilight-trails","name":"Twilight Trails","eventType":"season","heading":"Season","link":"https://leekduck.com/events/season-24-twilight-trails/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-09-08-season-24-twilight-trails/season-24-twilight-trails.jpg","start":"2026-09-08T10:00:00.000","end":"2026-12-01T10:00:00.000","extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"go-pass-november-2026","name":"GO Pass: November","eventType":"go-pass","heading":"GO Pass","link":"https://leekduck.com/events/go-pass-november-2026/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-03-go-pass-november-2026/go-pass-november-2026.jpg","start":"2026-11-03T10:00:00.000","end":"2026-12-01T10
 === data/evolutions.json (178237 bytes)
 [
     {
@@ -414,50 +414,48 @@
         "id": 384,
         "name": "Rayquaza",
        
-=== data/raidboss.json (44479 bytes)
+=== data/raidboss.json (44181 bytes)
 {
     "currentList": {
         "mega": [
             {
-                "id": "BEEDRILL",
-                "form": "BEEDRILL_MEGA",
+                "id": "METAGROSS",
+                "form": "METAGROSS_MEGA",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm15.fMEGA.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm15.fMEGA.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm376.fMEGA.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm376.fMEGA.s.icon.png"
                 },
                 "level": "mega",
                 "names": {
-                    "English": "Mega Beedrill",
-                    "German": "Mega-Bibor",
-                    "French": "M\u00e9ga-Dardargnan",
-                    "Italian": "MegaBeedrill",
-                    "Japanese": "\u30e1\u30ac\u30b9\u30d4\u30a2\u30fc",
-                    "Korean": "\uba54\uac00\ub3c5\uce68\ubd95",
-                    "Spanish": "Mega-Beedrill"
+                    "English": "Mega Metagross",
+                    "German": "Mega-Metagross",
+                    "French": "M\u00e9ga-M\u00e9talosse",
+                    "Italian": "MegaMetagross",
+                    "Japanese": "\u30e1\u30ac\u30e1\u30bf\u30b0\u30ed\u30b9",
+                    "Korean": "\uba54\uac00\uba54\ud0c0\uadf8\ub85c\uc2a4",
+                    "Spanish": "Mega-Metagross"
                 },
                 "shiny": true,
                 "types": [
-                    "Bug",
-                    "Poison"
+                    "Steel",
+                    "Psychic"
                 ],
                 "counter": {
+                    "Dark": 1.6,
                     "Fire": 1.6,
-                    "Flying": 1.6,
-                    "Psychic": 1.6,
-                    "Rock": 1.6
+                    "Ghost": 1.6,
+                    "Ground": 1.6
                 },
                 "weather": [
-                    "rain",
-                    "cloudy"
+                    "windy",
+                    "snow"
                 ],
                 "cpRange": [
-                    994,
-                    1054
+                    2078,
+                    2166
                 ],
                 "cpRangeBoost": [
-                    1242,
-       
 === data/released.json (61247 bytes)
 {
     "1": {
