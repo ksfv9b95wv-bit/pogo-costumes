@@ -28,6 +28,9 @@ jobs:
           get maxbattles.json https://pokemon-go-api.github.io/pokemon-go-api/api/maxbattles.json
           get raidboss.json https://pokemon-go-api.github.io/pokemon-go-api/api/raidboss.json
           get pokedex.json https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json
+          get raids_sd.json https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/raids.min.json
+          get eggs_sd.json https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/eggs.min.json
+          get research_sd.json https://raw.githubusercontent.com/bigfoott/ScrapedDuck/data/research.min.json
           if curl -fsSL --retry 3 -A "GO-Lists-data-updater/1.0 (github.com/ksfv9b95wv-bit/pogo-costumes)" "https://bulbapedia.bulbagarden.net/w/api.php?action=parse&page=Dynamax_(GO)&prop=text&format=json&formatversion=2" -o data/dynamax_bp.tmp; then mv data/dynamax_bp.tmp data/dynamax_bp.json; else echo "failed dynamax_bp"; rm -f data/dynamax_bp.tmp; fi
           for f in data/*.json; do echo "=== $f ($(wc -c < "$f") bytes)"; head -c 1500 "$f"; echo; done > data/_samples.txt
       - name: Build slim Pokedex
@@ -199,6 +202,60 @@ jobs:
             if [ "$n" -gt 900 ]; then mv data/pvp.tmp data/pvp.json; echo "pvp.json updated ($n entries)"; else echo "pvp too small ($n), kept old"; rm -f data/pvp.tmp; fi
           else echo "pvp build failed, kept old"; rm -f data/pvp.tmp; fi
           exit 0
+      - name: Detect newly released Pokemon
+        run: |
+          python3 - <<'PY'
+          # Anything that is in today's raids, Max Battles, eggs or Field Research is in the game,
+          # even if pogoapi's released list hasn't caught up. Once seen, it stays released.
+          import json,re,datetime
+          def L(f,d=None):
+              try: return json.load(open('data/'+f))
+              except Exception: return d
+          pdx=L('pokedex.json',[]) or []
+          byid={e['id']:e['dexNr'] for e in pdx if e.get('id')}
+          byname={}
+          for e in pdx:
+              n=((e.get('names') or {}).get('English') or '').lower()
+              if n: byname.setdefault(n,e['dexNr'])
+          rel=L('released.json',{}) or {}
+          nr=L('newly_released.json',{}) or {}
+          seen={}
+          def api(o,src):
+              if isinstance(o,dict):
+                  v=o.get('id')
+                  if isinstance(v,str) and v in byid: seen.setdefault(byid[v],src)
+                  for x in o.values(): api(x,src)
+              elif isinstance(o,list):
+                  for x in o: api(x,src)
+          for f,src in (('raidboss.json','raids'),('maxbattles.json','Max Battles')):
+              api((L(f,{}) or {}).get('currentList',{}),src)
+          def clean(n):
+              n=re.sub(r'\(.*?\)','',str(n)).strip()
+              n=re.sub(r'^(shadow|mega|primal|dynamax|gigantamax|alolan|galarian|hisuian|paldean|shiny)\s+','',n,flags=re.I)
+              n=re.sub(r'\s+[xy]$','',n,flags=re.I)
+              return n.strip().lower()
+          def sd(o,src):
+              if isinstance(o,dict):
+                  v=o.get('name')
+                  if isinstance(v,str) and clean(v) in byname: seen.setdefault(byname[clean(v)],src)
+                  for x in o.values(): sd(x,src)
+              elif isinstance(o,list):
+                  for x in o: sd(x,src)
+          for f,src in (('raids_sd.json','raids'),('eggs_sd.json','eggs'),('research_sd.json','Field Research')):
+              sd(L(f,[]),src)
+          today=datetime.date.today().isoformat()
+          sn=nr.get('_seen',{}); un=set(int(x) for x in nr.get('_unreleased',[]))
+          added=[]
+          for i,src in sorted(seen.items()):
+              if str(i) in rel: continue
+              if str(i) not in nr:
+                  nr[str(i)]=next(((e.get('names') or {}).get('English') for e in pdx if e['dexNr']==i),str(i)); added.append('%s (%s)'%(nr[str(i)],src))
+              un.discard(i); sn.setdefault(str(i),today)
+          nr['_unreleased']=sorted(un); nr['_seen']=sn
+          json.dump(nr,open('data/newly_released.json','w'),ensure_ascii=False,indent=1)
+          print('newly released:',added or 'none')
+          with open('data/_report.txt','a') as f: f.write('\nAUTO-RELEASED today: '+(', '.join(added) or 'none')+'\n')
+          PY
       - name: Save data to repo
         run: |
           git config user.name "github-actions"
