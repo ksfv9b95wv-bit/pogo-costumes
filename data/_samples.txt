@@ -70,8 +70,10 @@
 [{"i":1,"n":"Bulbasaur","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm1.icon.png","d":240910},{"i":2,"n":"Ivysaur","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm2.icon.png","d":240910},{"i":3,"n":"Venusaur","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm3.icon.png","d":240910},{"i":4,"n":"Charmander","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm4.icon.png","d":240910},{"i":5,"n":"Charmeleon","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm5.icon.png","d":240910},{"i":6,"n":"Charizard","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm6.icon.png","d":240910},{"i":7,"n":"Squirtle","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm7.icon.png","d":240910},{"i":8,"n":"Wartortle","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm8.icon.png","d":240910},{"i":9,"n":"Blastoise","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm9.icon.png","d":240910},{"i":10,"n":"Caterpie","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm10.icon.png","d":250324},{"i":11,"n":"Metapod","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm11.icon.png","d":250324},{"i":12,"n":"Butterfree","im":"https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm12.icon.png","d":250324},{"i":25,"
 === data/dynamax_bp.json (208443 bytes)
 {"parse":{"title":"Dynamax (GO)","pageid":319324,"text":"<div class=\"mw-content-ltr mw-parser-output\" lang=\"en\" dir=\"ltr\"><figure class=\"mw-halign-right\" typeof=\"mw:File/Thumb\"><a href=\"/wiki/File:GO_Dynamax_Kanto_Starters.jpg\" class=\"mw-file-description\"><img src=\"https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/300px-GO_Dynamax_Kanto_Starters.jpg\" decoding=\"async\" loading=\"lazy\" width=\"300\" height=\"169\" class=\"mw-file-element\" srcset=\"https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/450px-GO_Dynamax_Kanto_Starters.jpg 1.5x, https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/600px-GO_Dynamax_Kanto_Starters.jpg 2x\" data-file-width=\"1920\" data-file-height=\"1080\" /></a><figcaption>Promotional artwork of Dynamax from <a href=\"/wiki/Pok%C3%A9mon_GO\" title=\"Pokémon GO\">Pokémon GO</a></figcaption></figure>\n<p><b><a href=\"/wiki/Dynamax\" title=\"Dynamax\">Dynamax</a></b> is a temporary transformation that Pokémon can undergo. Dynamax was introduced to <a href=\"/wiki/Pok%C3%A9mon_GO\" title=\"Pokémon GO\">Pokémon GO</a> on September 4, 2024. Like in the <a href=\"/wiki/Core_series\" title=\"Core series\">core series</a>, Dynamax grants Pokémon tremendous strength and size and allows them to use powerful moves called <a href=\"/wiki/Max_Move_(GO)\" title=\"Max Move (GO)\">Max Moves</a>. Unlike the core series, only Pokémon caught
-=== data/events.json (50965 bytes)
-[{"eventID":"twilight-wishes-2026","name":"Twilight Wishes","eventType":"event","heading":"Event","link":"https://leekduck.com/events/twilight-wishes-2026/","image":"https://cdn.leekduck.com/assets/img/events/twilight-wishes-2026.jpg?v2","start":null,"end":null,"extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"max-mondays-2026-11-30","name":"Dynamax Cryogonal during Max Monday","eventType":"max-mondays","heading":"Max Mondays","link":"https://leekduck.com/events/max-mondays-2026-11-30/","image":"https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"season-24-twilight-trails","name":"Twilight Trails","eventType":"season","heading":"Season","link":"https://leekduck.com/events/season-24-twilight-trails/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-09-08-season-24-twilight-trails/season-24-twilight-trails.jpg","start":"2026-09-08T10:00:00.000","end":"2026-12-01T10:00:00.000","extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"go-pass-november-2026","name":"GO Pass: November","eventType":"go-pass","heading":"GO Pass","link":"https://leekduck.com/events/go-pass-november-2026/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-03-go-pass-november-2026/go-pass-november-2026.jpg","start":"2026-11-03T10:00:00.000","end":"2026-12-01T10
+=== data/eggs_sd.json (17820 bytes)
+[{"name":"Bulbasaur","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm1.icon.png","canBeShiny":true,"combatPower":{"min":637,"max":637},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Charmander","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm4.icon.png","canBeShiny":true,"combatPower":{"min":560,"max":560},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Squirtle","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm7.icon.png","canBeShiny":true,"combatPower":{"min":540,"max":540},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Chikorita","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm152.icon.png","canBeShiny":true,"combatPower":{"min":534,"max":534},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Cyndaquil","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm155.icon.png","canBeShiny":true,"combatPower":{"min":560,"max":560},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Totodile","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm158.icon.png","canBeShiny":true,"combatPower":{"min":646,"max":646},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Tre
+=== data/events.json (50881 bytes)
+[{"eventID":"twilight-wishes-2026","name":"Twilight Wishes","eventType":"event","heading":"Event","link":"https://leekduck.com/events/twilight-wishes-2026/","image":"https://cdn.leekduck.com/assets/img/events/twilight-wishes-2026.jpg?v2","start":null,"end":null,"extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"max-mondays-2026-11-30","name":"Dynamax Cryogonal during Max Monday","eventType":"max-mondays","heading":"Max Mondays","link":"https://leekduck.com/events/max-mondays-2026-11-30/","image":"https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"season-24-twilight-trails","name":"Twilight Trails","eventType":"season","heading":"Season","link":"https://leekduck.com/events/season-24-twilight-trails/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-09-08-season-24-twilight-trails/season-24-twilight-trails.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"go-pass-november-2026","name":"GO Pass: November","eventType":"go-pass","heading":"GO Pass","link":"https://leekduck.com/events/go-pass-november-2026/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-03-go-pass-november-2026/go-pass-november-2026.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}
 === data/evolutions.json (178237 bytes)
 [
     {
@@ -245,36 +247,40 @@
   {"id":"mega-chandelure","name":"Mega Chandelure","dex":609,"kind":"Mega debut","event":"Chandelure Super Mega Raid Day","start":"2026-10-31","end":"2026-10-31","how":"Super Mega Raids. Chandelure caught in these raids has Mega Level 1 unlocked. Shiny Chandelure chances are increased.","also":"Shiny available"},
   {"id":"h2-greavard","name":"Shiny Greavard","dex":971,"kind":"Shiny debut","event":"Halloween 2026 Part II","start":"2026-11-01","end":"2026-11-05","how":"Wild spawns, GO Pass rewards and Field Research."},
   {"id":"itw-regidrago","name":"Dynamax Regidrago","dex":895,"kind":"Dynamax debut","event":"Into the Wild","start":"2026-11-09T10:00","end":"2026-11-13T20:00","how":"5-star Max Battles. The featured Max Battle Hour is Thursday 12 November, 
-=== data/newly_released.json (473 bytes)
+=== data/newly_released.json (559 bytes)
 {
-"774": "Minior",
-"778": "Mimikyu",
-"807": "Zeraora",
-"824": "Blipbug",
-"825": "Dottler",
-"826": "Orbeetle",
-"843": "Silicobra",
-"844": "Sandaconda",
-"848": "Toxel",
-"849": "Toxtricity",
-"854": "Sinistea",
-"931": "Squawkabilly",
-"942": "Maschiff",
-"943": "Mabosstiff",
-"946": "Bramblin",
-"947": "Brambleghast",
-"968": "Orthworm",
-"973": "Flamigo",
-"902": "Basculegion",
-"846": "Arrokuda",
-"847": "Barraskewda",
-"955": "Flittle",
-"956": "Espathra",
-"_unreleased": [
-902
-]
+ "774": "Minior",
+ "778": "Mimikyu",
+ "807": "Zeraora",
+ "824": "Blipbug",
+ "825": "Dottler",
+ "826": "Orbeetle",
+ "843": "Silicobra",
+ "844": "Sandaconda",
+ "848": "Toxel",
+ "849": "Toxtricity",
+ "854": "Sinistea",
+ "931": "Squawkabilly",
+ "942": "Maschiff",
+ "943": "Mabosstiff",
+ "946": "Bramblin",
+ "947": "Brambleghast",
+ "968": "Orthworm",
+ "973": "Flamigo",
+ "902": "Basculegion",
+ "846": "Arrokuda",
+ "847": "Barraskewda",
+ "955": "Flittle",
+ "956": "Espathra",
+ "_unreleased": [
+  902
+ ],
+ "771": "Pyukumuku",
+ "_seen": {
+  "771": "2026-12-02"
+ }
 }
-=== data/pokedex.json (14909519 bytes)
+=== data/pokedex.json (14965787 bytes)
 [
     {
         "id": "BULBASAUR",
@@ -414,7 +420,7 @@
         "id": 384,
         "name": "Rayquaza",
        
-=== data/raidboss.json (44181 bytes)
+=== data/raidboss.json (37972 bytes)
 {
     "currentList": {
         "mega": [
@@ -456,6 +462,8 @@
                     2166
                 ],
                 "cpRangeBoost": [
+=== data/raids_sd.json (8289 bytes)
+[{"name":"Alolan Diglett","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"ground","image":"https://leekduck.com/assets/img/types/ground.png"},{"name":"steel","image":"https://leekduck.com/assets/img/types/steel.png"}],"combatPower":{"normal":{"min":352,"max":389},"boosted":{"min":440,"max":486}},"boostedWeather":[{"name":"sunny","image":"https://leekduck.com/assets/img/weather/sunny.png"},{"name":"snow","image":"https://leekduck.com/assets/img/weather/snowy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png"},{"name":"Frillish","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"water","image":"https://leekduck.com/assets/img/types/water.png"},{"name":"ghost","image":"https://leekduck.com/assets/img/types/ghost.png"}],"combatPower":{"normal":{"min":668,"max":718},"boosted":{"min":835,"max":898}},"boostedWeather":[{"name":"rainy","image":"https://leekduck.com/assets/img/weather/rainy.png"},{"name":"fog","image":"https://leekduck.com/assets/img/weather/foggy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png"},{"name":"Frillish (Female)","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"water","image":"https://leekduck.com/assets/img/types/water.png"},{"name":"ghost","image":"https://leekduck.com/assets/img/types/ghost.png"}],"combatPower":{"normal":{"min":668,"max":718},"boosted":{"min":835,"max":898}},"boostedWeather":[{"name":"rainy","image":"https://leekduck.com/assets/img/weather/rain
 === data/released.json (61247 bytes)
 {
     "1": {
@@ -553,6 +561,8 @@
     "24": {
         "id": 24,
         "name": "Ar
+=== data/research_sd.json (32854 bytes)
+[{"text":"<span>Catch 10 Water-type Pokémon</span>","rewards":[{"name":"Psyduck","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm54.icon.png","canBeShiny":false,"combatPower":{"min":439,"max":474}},{"name":"Tentacool","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm72.icon.png","canBeShiny":false,"combatPower":{"min":411,"max":446}},{"name":"Shellder","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm90.icon.png","canBeShiny":false,"combatPower":{"min":428,"max":463}}]},{"text":"<span>Catch 20 Grass- or Water-type Pokémon</span>","rewards":[{"name":"Slowbro","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm80.icon.png","canBeShiny":false,"combatPower":{"min":1037,"max":1090}},{"name":"Ludicolo","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm272.icon.png","canBeShiny":false,"combatPower":{"min":944,"max":995}},{"name":"Breloom","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm286.icon.png","canBeShiny":false,"combatPower":{"min":1071,"max":1126}}]},{"text":"<span>Win a raid</span>","rewards":[{"name":"Shellder","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm90.icon.png","canBeShiny":false,"combatPower":{"min":428,"max":463}},{"name":"Cloyster","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm91.icon.png","canBeShiny":false,"combatPower":{"min":1037,"max":1092}},{"name":"Staryu","image":"https://cdn.leekduck.com/assets/img/pokemon_icons_
 === data/shadow.json (15891 bytes)
 {
     "1": {
