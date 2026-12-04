@@ -2,302 +2,126 @@
     "currentList": {
         "mega": [
             {
-                "id": "METAGROSS",
-                "form": "METAGROSS_MEGA",
+                "id": "SLOWBRO",
+                "form": "SLOWBRO_MEGA",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm376.fMEGA.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm376.fMEGA.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fMEGA.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fMEGA.s.icon.png"
                 },
                 "level": "mega",
                 "names": {
-                    "English": "Mega Metagross",
-                    "German": "Mega-Metagross",
-                    "French": "M\u00e9ga-M\u00e9talosse",
-                    "Italian": "MegaMetagross",
-                    "Japanese": "\u30e1\u30ac\u30e1\u30bf\u30b0\u30ed\u30b9",
-                    "Korean": "\uba54\uac00\uba54\ud0c0\uadf8\ub85c\uc2a4",
-                    "Spanish": "Mega-Metagross"
+                    "English": "Mega Slowbro",
+                    "German": "Mega-Lahmus",
+                    "French": "M\u00e9ga-Flagadoss",
+                    "Italian": "MegaSlowbro",
+                    "Japanese": "\u30e1\u30ac\u30e4\u30c9\u30e9\u30f3",
+                    "Korean": "\uba54\uac00\uc57c\ub3c4\ub780",
+                    "Spanish": "Mega-Slowbro"
                 },
                 "shiny": true,
                 "types": [
-                    "Steel",
+                    "Water",
                     "Psychic"
                 ],
                 "counter": {
+                    "Bug": 1.6,
                     "Dark": 1.6,
-                    "Fire": 1.6,
+                    "Electric": 1.6,
                     "Ghost": 1.6,
-                    "Ground": 1.6
+                    "Grass": 1.6
                 },
                 "weather": [
-                    "windy",
-                    "snow"
+                    "rain",
+                    "windy"
                 ],
                 "cpRange": [
-                    2078,
-                    2166
+                    1382,
+                    1454
                 ],
                 "cpRangeBoost": [
-                    2598,
-                    2708
+                    1728,
+                    1817
                 ],
                 "battleResult": {
                     "easy": {
                         "name": "easy",
                         "friendshipLevel": 0,
                         "pokemonLevel": 20,
-                        "totalEstimator": 3.138
+                        "totalEstimator": 2.239
                     },
                     "normal": {
                         "name": "normal",
                         "friendshipLevel": 3,
                         "pokemonLevel": 30,
-                        "totalEstimator": 1.944
+                        "totalEstimator": 1.574
                     },
                     "hard": {
                         "name": "hard",
                         "friendshipLevel": 4,
                         "pokemonLevel": 40,
-                        "totalEstimator": 1.654
+                        "totalEstimator": 1.37
                     }
                 }
             }
         ],
         "lvl5": [
             {
-                "id": "DEOXYS",
-                "form": "DEOXYS_ATTACK",
+                "id": "REGIDRAGO",
+                "form": "REGIDRAGO",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm386.fATTACK.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm386.fATTACK.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm895.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm895.s.icon.png"
                 },
                 "level": "lvl5",
                 "names": {
-                    "English": "Deoxys (Attack Forme)",
-                    "German": "Deoxys (Angriffsform)",
-                    "French": "Deoxys (Attack Forme)",
-                    "Italian": "Deoxys (Forma Attacco)",
-                    "Japanese": "\u30c7\u30aa\u30ad\u30b7\u30b9 (\u30a2\u30bf\u30c3\u30af\u30d5\u30a9\u30eb\u30e0)",
-                    "Korean": "\ud14c\uc624\ud0a4\uc2a4 (Attack Forme)",
-                    "Spanish": "Deoxys (Forma Ataque)"
+                    "English": "Regidrago",
+                    "German": "Regidrago",
+                    "French": "Regidrago",
+                    "Italian": "Regidrago",
+                    "Japanese": "\u30ec\u30b8\u30c9\u30e9\u30b4",
+                    "Korean": "\ub808\uc9c0\ub4dc\ub798\uace0",
+                    "Spanish": "Regidrago"
                 },
                 "shiny": true,
                 "types": [
-                    "Psychic"
+                    "Dragon"
                 ],
                 "counter": {
-                    "Bug": 1.6,
-                    "Dark": 1.6,
-                    "Ghost": 1.6
+                    "Dragon": 1.6,
+                    "Fairy": 1.6,
+                    "Ice": 1.6
                 },
                 "weather": [
                     "windy"
                 ],
                 "cpRange": [
-                    1372,
-                    1474
+                    1614,
+                    1699
                 ],
                 "cpRangeBoost": [
-                    1716,
-                    1842
+                    2017,
+                    2124
                 ],
                 "battleResult": {
                     "easy": {
                         "name": "easy",
                         "friendshipLevel": 0,
                         "pokemonLevel": 20,
-                        "totalEstimator": 1.041
+                        "totalEstimator": 1.439
                     },
                     "normal": {
                         "name": "normal",
                         "friendshipLevel": 3,
                         "pokemonLevel": 30,
-                        "totalEstimator": 0.7007
+                        "totalEstimator": 0.9955
                     },
                     "hard": {
                         "name": "hard",
                         "friendshipLevel": 4,
                         "pokemonLevel": 40,
-                        "totalEstimator": 0.6031
-                    }
-                }
-            },
-            {
-                "id": "DEOXYS",
-                "form": "DEOXYS_DEFENSE",
-                "costume": null,
-                "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm386.fDEFENSE.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm386.fDEFENSE.s.icon.png"
-                },
-                "level": "lvl5",
-                "names": {
-                    "English": "Deoxys (Defense Forme)",
-                    "German": "Deoxys (Verteidigungsform)",
-                    "French": "Deoxys (Defense Forme)",
-                    "Italian": "Deoxys (Forma Difesa)",
-                    "Japanese": "\u30c7\u30aa\u30ad\u30b7\u30b9 (\u30c7\u30a3\u30d5\u30a7\u30f3\u30b9\u30d5\u30a9\u30eb\u30e0)",
-                    "Korean": "\ud14c\uc624\ud0a4\uc2a4 (Defense Forme)",
-                    "Spanish": "Deoxys (Forma Defensa)"
-                },
-                "shiny": true,
-                "types": [
-                    "Psychic"
-                ],
-                "counter": {
-                    "Bug": 1.6,
-                    "Dark": 1.6,
-                    "Ghost": 1.6
-                },
-                "weather": [
-                    "windy"
-                ],
-                "cpRange": [
-                    1228,
-                    1299
-                ],
-                "cpRangeBoost": [
-                    1535,
-                    1624
-                ],
-                "battleResult": {
-                    "easy": {
-                        "name": "easy",
-                        "friendshipLevel": 0,
-                        "pokemonLevel": 20,
-                        "totalEstimator": 4.581
-                    },
-                    "normal": {
-                        "name": "normal",
-                        "friendshipLevel": 3,
-                        "pokemonLevel": 30,
-                        "totalEstimator": 3.302
-                    },
-                    "hard": {
-                        "name": "hard",
-                        "friendshipLevel": 4,
-                        "pokemonLevel": 40,
-                        "totalEstimator": 2.934
-                    }
-                }
-            },
-            {
-                "id": "DEOXYS",
-                "form": "DEOXYS_SPEED",
-                "costume": null,
-                "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm386.fSPEED.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm386.fSPEED.s.icon.png"
-                },
-                "level": "lvl5",
-                "names": {
-                    "English": "Deoxys (Speed Forme)",
-                    "German": "Deoxys (Initiativeform)",
-                    "French": "Deoxys (Speed Forme)",
-                    "Italian": "Deoxys (Forma Velocit\u00e0)",
-                    "Japanese": "\u30c7\u30aa\u30ad\u30b7\u30b9 (\u30b9\u30d4\u30fc\u30c9\u30d5\u30a9\u30eb\u30e0)",
-                    "Korean": "\ud14c\uc624\ud0a4\uc2a4 (Speed Forme)",
-                    "Spanish": "Deoxys (Forma Velocidad)"
-                },
-                "shiny": true,
-                "types": [
-                    "Psychic"
-                ],
-                "counter": {
-                    "Bug": 1.6,
-                    "Dark": 1.6,
-                    "Ghost": 1.6
-                },
-                "weather": [
-                    "windy"
-                ],
-                "cpRange": [
-                    1568,
-                    1645
-                ],
-                "cpRangeBoost": [
-                    1960,
-                    2056
-                ],
-                "battleResult": {
-                    "easy": {
-                        "name": "easy",
-                        "friendshipLevel": 0,
-                        "pokemonLevel": 20,
-                        "totalEstimator": 3.191
-                    },
-                    "normal": {
-                        "name": "normal",
-                        "friendshipLevel": 3,
-                        "pokemonLevel": 30,
-                        "totalEstimator": 2.295
-                    },
-                    "hard": {
-                        "name": "hard",
-                        "friendshipLevel": 4,
-                        "pokemonLevel": 40,
-                        "totalEstimator": 2.007
-                    }
-                }
-            },
-            {
-                "id": "DEOXYS",
-                "form": "DEOXYS",
-                "costume": null,
-                "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm386.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm386.s.icon.png"
-                },
-                "level": "lvl5",
-                "names": {
-                    "English": "Deoxys",
-                    "German": "Deoxys",
-                    "French": "Deoxys",
-                    "Italian": "Deoxys",
-                    "Japanese": "\u30c7\u30aa\u30ad\u30b7\u30b9",
-                    "Korean": "\ud14c\uc624\ud0a4\uc2a4",
-                    "Spanish": "Deoxys"
-                },
-                "shiny": true,
-                "types": [
-                    "Psychic"
-                ],
-                "counter": {
-                    "Bug": 1.6,
-                    "Dark": 1.6,
-                    "Ghost": 1.6
-                },
-                "weather": [
-                    "windy"
-                ],
-                "cpRange": [
-                    1717,
-                    1806
-                ],
-                "cpRangeBoost": [
-                    2146,
-                    2257
-                ],
-                "battleResult": {
-                    "easy": {
-                        "name": "easy",
-                        "friendshipLevel": 0,
-                        "pokemonLevel": 20,
-                        "totalEstimator": 2.08
-                    },
-                    "normal": {
-                        "name": "normal",
-                        "friendshipLevel": 3,
-                        "pokemonLevel": 30,
-                        "totalEstimator": 1.37
-                    },
-                    "hard": {
-                        "name": "hard",
-                        "friendshipLevel": 4,
-                        "pokemonLevel": 40,
-                        "totalEstimator": 1.173
+                        "totalEstimator": 0.8694
                     }
                 }
             }
@@ -1044,12 +868,12 @@
         "German": {
             "svg": "/api/graphics/German/default.svg",
             "png": "/api/graphics/German/default.png",
-            "sha512": "259a6678494e7c7ec515e5772adf06b72a9aaa59b121d76d4b2dd2ef9570d258d5cbe797e4153c0469f35cb124a49f5a537afbd70bfc1ef6707c254681115c76"
+            "sha512": "9adbd820822347f66e6160a0022a400ca5803efb7c667a1f1c0fa19d60334568bc624f03bea5521c70955829d258d2c592ae9b22b9b9fe9f5bb243979afe0455"
         },
         "English": {
             "svg": "/api/graphics/English/default.svg",
             "png": "/api/graphics/English/default.png",
-            "sha512": "111f1e3db9a7f0244a7f50a66eace6fab1470641fa3787c70f4d6f4005ead7d65f22512e0a92eef8478123785f6caaedab2a756a582e28d271d86fb80ef33279"
+            "sha512": "c136b0a79f87dabb0f485dd58953875e0f1c771ab49ee726adf398354a6e09559382c3c822de7d9339313303e92b7f190be2b612c15320c0d795bc77b5a5389b"
         }
     }
 }
