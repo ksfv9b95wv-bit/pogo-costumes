@@ -219,11 +219,13 @@ jobs:
               if n: byname.setdefault(n,e['dexNr'])
           rel=L('released.json',{}) or {}
           nr=L('newly_released.json',{}) or {}
-          seen={}
+          seen={}; shy=set()
           def api(o,src):
               if isinstance(o,dict):
                   v=o.get('id')
-                  if isinstance(v,str) and v in byid: seen.setdefault(byid[v],src)
+                  if isinstance(v,str) and v in byid:
+                      seen.setdefault(byid[v],src)
+                      if o.get('shiny') is True: shy.add(byid[v])
                   for x in o.values(): api(x,src)
               elif isinstance(o,list):
                   for x in o: api(x,src)
@@ -237,7 +239,9 @@ jobs:
           def sd(o,src):
               if isinstance(o,dict):
                   v=o.get('name')
-                  if isinstance(v,str) and clean(v) in byname: seen.setdefault(byname[clean(v)],src)
+                  if isinstance(v,str) and clean(v) in byname:
+                      seen.setdefault(byname[clean(v)],src)
+                      if o.get('canBeShiny') is True or o.get('shiny') is True: shy.add(byname[clean(v)])
                   for x in o.values(): sd(x,src)
               elif isinstance(o,list):
                   for x in o: sd(x,src)
@@ -254,6 +258,12 @@ jobs:
           nr['_unreleased']=sorted(un); nr['_seen']=sn
           json.dump(nr,open('data/newly_released.json','w'),ensure_ascii=False,indent=1)
           print('newly released:',added or 'none')
+          # shiny: anything currently offered as shiny that the shiny list doesn't know yet
+          shl=L('shiny.json',{}) or {}; sx=L('shiny_extra.json',[]) or []; addS=[]
+          for i in sorted(shy):
+              if str(i) not in shl and i not in sx: sx.append(i); addS.append(next(((e.get('names') or {}).get('English') for e in pdx if e['dexNr']==i),str(i)))
+          json.dump(sorted(sx),open('data/shiny_extra.json','w'))
+          with open('data/_report.txt','a') as f: f.write('AUTO-SHINY today: '+(', '.join(addS) or 'none')+'\n')
           with open('data/_report.txt','a') as f: f.write('\nAUTO-RELEASED today: '+(', '.join(added) or 'none')+'\n')
           PY
       - name: Save data to repo
