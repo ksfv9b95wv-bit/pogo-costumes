@@ -256,6 +256,26 @@ jobs:
                   nr[str(i)]=next(((e.get('names') or {}).get('English') for e in pdx if e['dexNr']==i),str(i)); added.append('%s (%s)'%(nr[str(i)],src))
               un.discard(i); sn.setdefault(str(i),today)
           nr['_unreleased']=sorted(un); nr['_seen']=sn
+          # forms: release a not-yet-released form once its species + form name shows up in raids, eggs or research
+          txt=[]
+          def grab(o):
+              if isinstance(o,dict):
+                  for k in ('name','id','form','formId'):
+                      v=o.get(k)
+                      if isinstance(v,str): txt.append(v.lower().replace('_',' '))
+                  for x in o.values(): grab(x)
+              elif isinstance(o,list):
+                  for x in o: grab(x)
+          grab((L('raidboss.json',{}) or {}).get('currentList',{})); grab((L('maxbattles.json',{}) or {}).get('currentList',{}))
+          for f in ('raids_sd.json','eggs_sd.json','research_sd.json'): grab(L(f,[]))
+          fu=nr.get('_forms_unreleased',[]); keep=[]; addF=[]
+          for x in fu:
+              n=str(x.get('name','')).lower(); fm=str(x.get('form','')).lower().replace('é','e')
+              if not x.get('battle') and n and fm and any(n in t and fm in t.replace('é','e') for t in txt):
+                  addF.append('%s (%s)'%(x.get('name'),x.get('form')))
+              else: keep.append(x)
+          if fu: nr['_forms_unreleased']=keep
+          with open('data/_report.txt','a') as f: f.write('AUTO-FORM today: '+(', '.join(addF) or 'none')+'\n')
           json.dump(nr,open('data/newly_released.json','w'),ensure_ascii=False,indent=1)
           print('newly released:',added or 'none')
           # shiny: anything currently offered as shiny that the shiny list doesn't know yet
