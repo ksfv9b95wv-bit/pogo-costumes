@@ -27,9 +27,84 @@
  ],
  "771": "Pyukumuku",
  "_seen": {
-  "771": "2026-12-02",
-  "824": "2026-12-03",
-  "942": "2026-12-03",
-  "955": "2026-12-03"
- }
+  "771": "2026-12-02"
+ },
+ "_forms_unreleased": [
+  {
+   "id": "555.fZEN",
+   "name": "Darmanitan",
+   "form": "Zen"
+  },
+  {
+   "id": "555.fGALARIAN_ZEN",
+   "name": "Darmanitan",
+   "form": "Galarian Zen"
+  },
+  {
+   "id": "648.fPIROUETTE",
+   "name": "Meloetta",
+   "form": "Pirouette"
+  },
+  {
+   "id": "666.fFANCY",
+   "name": "Vivillon",
+   "form": "Fancy"
+  },
+  {
+   "id": "666.fPOKEBALL",
+   "name": "Vivillon",
+   "form": "Poké Ball"
+  },
+  {
+   "id": "774.fORANGE",
+   "name": "Minior",
+   "form": "Orange"
+  },
+  {
+   "id": "774.fINDIGO",
+   "name": "Minior",
+   "form": "Indigo"
+  },
+  {
+   "id": "774.fVIOLET",
+   "name": "Minior",
+   "form": "Violet"
+  },
+  {
+   "id": "681.fBLADE",
+   "name": "Aegislash",
+   "form": "Blade",
+   "battle": true
+  },
+  {
+   "id": "746.fSCHOOL",
+   "name": "Wishiwashi",
+   "form": "School",
+   "battle": true
+  },
+  {
+   "id": "778.fBUSTED",
+   "name": "Mimikyu",
+   "form": "Busted",
+   "battle": true
+  },
+  {
+   "id": "845.fGULPING",
+   "name": "Cramorant",
+   "form": "Gulping",
+   "battle": true
+  },
+  {
+   "id": "845.fGORGING",
+   "name": "Cramorant",
+   "form": "Gorging",
+   "battle": true
+  },
+  {
+   "id": "877.fHANGRY",
+   "name": "Morpeko",
+   "form": "Hangry",
+   "battle": true
+  }
+ ]
 }
