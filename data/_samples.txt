@@ -247,7 +247,7 @@
   {"id":"mega-chandelure","name":"Mega Chandelure","dex":609,"kind":"Mega debut","event":"Chandelure Super Mega Raid Day","start":"2026-10-31","end":"2026-10-31","how":"Super Mega Raids. Chandelure caught in these raids has Mega Level 1 unlocked. Shiny Chandelure chances are increased.","also":"Shiny available"},
   {"id":"h2-greavard","name":"Shiny Greavard","dex":971,"kind":"Shiny debut","event":"Halloween 2026 Part II","start":"2026-11-01","end":"2026-11-05","how":"Wild spawns, GO Pass rewards and Field Research."},
   {"id":"itw-regidrago","name":"Dynamax Regidrago","dex":895,"kind":"Dynamax debut","event":"Into the Wild","start":"2026-11-09T10:00","end":"2026-11-13T20:00","how":"5-star Max Battles. The featured Max Battle Hour is Thursday 12 November, 
-=== data/newly_released.json (628 bytes)
+=== data/newly_released.json (1783 bytes)
 {
  "774": "Minior",
  "778": "Mimikyu",
@@ -277,13 +277,70 @@
  ],
  "771": "Pyukumuku",
  "_seen": {
-  "771": "2026-12-02",
-  "824": "2026-12-03",
-  "942": "2026-12-03",
-  "955": "2026-12-03"
- }
-}
-=== data/pokedex.json (14966658 bytes)
+  "771": "2026-12-02"
+ },
+ "_forms_unreleased": [
+  {
+   "id": "555.fZEN",
+   "name": "Darmanitan",
+   "form": "Zen"
+  },
+  {
+   "id": "555.fGALARIAN_ZEN",
+   "name": "Darmanitan",
+   "form": "Galarian Zen"
+  },
+  {
+   "id": "648.fPIROUETTE",
+   "name": "Meloetta",
+   "form": "Pirouette"
+  },
+  {
+   "id": "666.fFANCY",
+   "name": "Vivillon",
+   "form": "Fancy"
+  },
+  {
+   "id": "666.fPOKEBALL",
+   "name": "Vivillon",
+   "form": "Poké Ball"
+  },
+  {
+   "id": "774.fORANGE",
+   "name": "Minior",
+   "form": "Orange"
+  },
+  {
+   "id": "774.fINDIGO",
+   "name": "Minior",
+   "form": "Indigo"
+  },
+  {
+   "id": "774.fVIOLET",
+   "name": "Minior",
+   "form": "Violet"
+  },
+  {
+   "id": "681.fBLADE",
+   "name": "Aegislash",
+   "form": "Blade",
+   "battle": true
+  },
+  {
+   "id": "746.fSCHOOL",
+   "name": "Wishiwashi",
+   "form": "School",
+   "battle": true
+  },
+  {
+   "id": "778.fBUSTED",
+   "name": "Mimikyu",
+   "form": "Busted",
+   "battle": true
+  },
+  {
+   "id
+=== data/pokedex.json (14966651 bytes)
 [
     {
         "id": "BULBASAUR",
@@ -423,50 +480,50 @@
         "id": 384,
         "name": "Rayquaza",
        
-=== data/raidboss.json (33146 bytes)
+=== data/raidboss.json (48574 bytes)
 {
     "currentList": {
         "mega": [
             {
-                "id": "SLOWBRO",
-                "form": "SLOWBRO_MEGA",
+                "id": "GENGAR",
+                "form": "GENGAR_MEGA",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fMEGA.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fMEGA.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.fMEGA.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.fMEGA.s.icon.png"
                 },
                 "level": "mega",
                 "names": {
-                    "English": "Mega Slowbro",
-                    "German": "Mega-Lahmus",
-                    "French": "M\u00e9ga-Flagadoss",
-                    "Italian": "MegaSlowbro",
-                    "Japanese": "\u30e1\u30ac\u30e4\u30c9\u30e9\u30f3",
-                    "Korean": "\uba54\uac00\uc57c\ub3c4\ub780",
-                    "Spanish": "Mega-Slowbro"
+                    "English": "Mega Gengar",
+                    "German": "Mega-Gengar",
+                    "French": "M\u00e9ga-Ectoplasma",
+                    "Italian": "MegaGengar",
+                    "Japanese": "\u30e1\u30ac\u30b2\u30f3\u30ac\u30fc",
+                    "Korean": "\uba54\uac00\ud32c\ud140",
+                    "Spanish": "Mega-Gengar"
                 },
                 "shiny": true,
                 "types": [
-                    "Water",
-                    "Psychic"
+                    "Ghost",
+                    "Poison"
                 ],
                 "counter": {
-                    "Bug": 1.6,
                     "Dark": 1.6,
-                    "Electric": 1.6,
                     "Ghost": 1.6,
-                    "Grass": 1.6
+                    "Ground": 1.6,
+                    "Psychic": 1.6
                 },
                 "weather": [
-                    "rain",
-                    "windy"
+                    "cloudy",
+                    "fog"
                 ],
                 "cpRange": [
-                    1382,
-                    1454
+                    1566,
+                    1644
                 ],
                 "cpRangeBoost": [
-  
+                    1958,
+                   
 === data/raids_sd.json (10696 bytes)
 [{"name":"Bagon","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"dragon","image":"https://leekduck.com/assets/img/types/dragon.png"}],"combatPower":{"normal":{"min":612,"max":660},"boosted":{"min":765,"max":826}},"boostedWeather":[{"name":"windy","image":"https://leekduck.com/assets/img/weather/windy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png"},{"name":"Litten","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"fire","image":"https://leekduck.com/assets/img/types/fire.png"}],"combatPower":{"normal":{"min":545,"max":591},"boosted":{"min":682,"max":739}},"boostedWeather":[{"name":"sunny","image":"https://leekduck.com/assets/img/weather/sunny.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png"},{"name":"Frigibax","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"dragon","image":"https://leekduck.com/assets/img/types/dragon.png"},{"name":"ice","image":"https://leekduck.com/assets/img/types/ice.png"}],"combatPower":{"normal":{"min":662,"max":712},"boosted":{"min":827,"max":891}},"boostedWeather":[{"name":"windy","image":"https://leekduck.com/assets/img/weather/windy.png"},{"name":"snow","image":"https://leekduck.com/assets/img/weather/snowy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png"},{"name":"Raichu","tier":"3-Star Raids","canBeShiny":true,"types":[{"name":"electric","image":"https://leekduck.com/assets/img/types/electric.png"}],"combatPower":{"normal
 === data/released.json (61247 bytes)

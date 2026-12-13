@@ -226667,13 +226667,13 @@
                         "id": "BISHARP_KINGAMBIT_EVOLUTION_QUEST",
                         "type": "QUEST_COMPLETE_BATTLE",
                         "names": {
-                            "English": "Defeat 15 Dark- or Steel-type Raid Bosses",
-                            "German": "Besiege 15 Raid-Bosse vom Typ Unlicht oder Stahl.",
-                            "French": "Remporte un combat contre 15\u00a0Boss de Raids de type T\u00e9n\u00e8bres ou Acier",
-                            "Italian": "Sconfiggi 15 boss dei raid di tipo Buio o Acciaio",
-                            "Japanese": "\u3042\u304f\u30bf\u30a4\u30d7\u304b\u306f\u304c\u306d\u30bf\u30a4\u30d7\u306e\u30dc\u30b9\u30dd\u30b1\u30e2\u30f315\u5339\u306b\u52dd\u3064",
-                            "Korean": "\uc545\ud0c0\uc785 \ub610\ub294 \uac15\ucca0\ud0c0\uc785\uc758 \ubcf4\uc2a4 \ud3ec\ucf13\ubaac 15\ub9c8\ub9ac\uc5d0\uac8c \uc774\uae34\ub2e4",
-                            "Spanish": "Derrota a 15 jefes de incursi\u00f3n de tipo Siniestro o Acero"
+                            "English": "Defeat 1 Dark- or Steel-type Raid Bosses",
+                            "German": "Besiege 1 Raid-Bosse vom Typ Unlicht oder Stahl.",
+                            "French": "Remporte un combat contre 1\u00a0Boss de Raids de type T\u00e9n\u00e8bres ou Acier",
+                            "Italian": "Sconfiggi 1 boss dei raid di tipo Buio o Acciaio",
+                            "Japanese": "\u3042\u304f\u30bf\u30a4\u30d7\u304b\u306f\u304c\u306d\u30bf\u30a4\u30d7\u306e\u30dc\u30b9\u30dd\u30b1\u30e2\u30f31\u5339\u306b\u52dd\u3064",
+                            "Korean": "\uc545\ud0c0\uc785 \ub610\ub294 \uac15\ucca0\ud0c0\uc785\uc758 \ubcf4\uc2a4 \ud3ec\ucf13\ubaac 1\ub9c8\ub9ac\uc5d0\uac8c \uc774\uae34\ub2e4",
+                            "Spanish": "Derrota a 1 jefes de incursi\u00f3n de tipo Siniestro o Acero"
                         }
                     }
                 ]

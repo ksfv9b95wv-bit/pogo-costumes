@@ -2,70 +2,503 @@
     "currentList": {
         "mega": [
             {
-                "id": "SLOWBRO",
-                "form": "SLOWBRO_MEGA",
+                "id": "GENGAR",
+                "form": "GENGAR_MEGA",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fMEGA.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm80.fMEGA.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.fMEGA.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.fMEGA.s.icon.png"
                 },
                 "level": "mega",
                 "names": {
-                    "English": "Mega Slowbro",
-                    "German": "Mega-Lahmus",
-                    "French": "M\u00e9ga-Flagadoss",
-                    "Italian": "MegaSlowbro",
-                    "Japanese": "\u30e1\u30ac\u30e4\u30c9\u30e9\u30f3",
-                    "Korean": "\uba54\uac00\uc57c\ub3c4\ub780",
-                    "Spanish": "Mega-Slowbro"
+                    "English": "Mega Gengar",
+                    "German": "Mega-Gengar",
+                    "French": "M\u00e9ga-Ectoplasma",
+                    "Italian": "MegaGengar",
+                    "Japanese": "\u30e1\u30ac\u30b2\u30f3\u30ac\u30fc",
+                    "Korean": "\uba54\uac00\ud32c\ud140",
+                    "Spanish": "Mega-Gengar"
                 },
                 "shiny": true,
                 "types": [
-                    "Water",
-                    "Psychic"
+                    "Ghost",
+                    "Poison"
                 ],
                 "counter": {
-                    "Bug": 1.6,
                     "Dark": 1.6,
-                    "Electric": 1.6,
                     "Ghost": 1.6,
-                    "Grass": 1.6
+                    "Ground": 1.6,
+                    "Psychic": 1.6
                 },
                 "weather": [
-                    "rain",
-                    "windy"
+                    "cloudy",
+                    "fog"
                 ],
                 "cpRange": [
-                    1382,
-                    1454
+                    1566,
+                    1644
                 ],
                 "cpRangeBoost": [
-                    1728,
-                    1817
+                    1958,
+                    2055
                 ],
                 "battleResult": {
                     "easy": {
                         "name": "easy",
                         "friendshipLevel": 0,
                         "pokemonLevel": 20,
-                        "totalEstimator": 2.239
+                        "totalEstimator": 2.177
                     },
                     "normal": {
                         "name": "normal",
                         "friendshipLevel": 3,
                         "pokemonLevel": 30,
-                        "totalEstimator": 1.574
+                        "totalEstimator": 1.376
                     },
                     "hard": {
                         "name": "hard",
                         "friendshipLevel": 4,
                         "pokemonLevel": 40,
-                        "totalEstimator": 1.37
+                        "totalEstimator": 1.216
                     }
                 }
             }
         ],
         "lvl5": [
+            {
+                "id": "LATIAS",
+                "form": "LATIAS",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm380.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm380.s.icon.png"
+                },
+                "level": "lvl5",
+                "names": {
+                    "English": "Latias",
+                    "German": "Latias",
+                    "French": "Latias",
+                    "Italian": "Latias",
+                    "Japanese": "\u30e9\u30c6\u30a3\u30a2\u30b9",
+                    "Korean": "\ub77c\ud2f0\uc544\uc2a4",
+                    "Spanish": "Latias"
+                },
+                "shiny": true,
+                "types": [
+                    "Dragon",
+                    "Psychic"
+                ],
+                "counter": {
+                    "Bug": 1.6,
+                    "Dark": 1.6,
+                    "Dragon": 1.6,
+                    "Fairy": 1.6,
+                    "Ghost": 1.6,
+                    "Ice": 1.6
+                },
+                "weather": [
+                    "windy"
+                ],
+                "cpRange": [
+                    1921,
+                    2006
+                ],
+                "cpRangeBoost": [
+                    2402,
+                    2507
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 3.482
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 2.273
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 1.967
+                    }
+                }
+            },
+            {
+                "id": "LATIOS",
+                "form": "LATIOS",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm381.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm381.s.icon.png"
+                },
+                "level": "lvl5",
+                "names": {
+                    "English": "Latios",
+                    "German": "Latios",
+                    "French": "Latios",
+                    "Italian": "Latios",
+                    "Japanese": "\u30e9\u30c6\u30a3\u30aa\u30b9",
+                    "Korean": "\ub77c\ud2f0\uc624\uc2a4",
+                    "Spanish": "Latios"
+                },
+                "shiny": true,
+                "types": [
+                    "Dragon",
+                    "Psychic"
+                ],
+                "counter": {
+                    "Bug": 1.6,
+                    "Dark": 1.6,
+                    "Dragon": 1.6,
+                    "Fairy": 1.6,
+                    "Ghost": 1.6,
+                    "Ice": 1.6
+                },
+                "weather": [
+                    "windy"
+                ],
+                "cpRange": [
+                    2090,
+                    2178
+                ],
+                "cpRangeBoost": [
+                    2613,
+                    2723
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 3.154
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 1.959
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 1.698
+                    }
+                }
+            },
+            {
+                "id": "HEATRAN",
+                "form": "HEATRAN",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm485.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm485.s.icon.png"
+                },
+                "level": "lvl5",
+                "names": {
+                    "English": "Heatran",
+                    "German": "Heatran",
+                    "French": "Heatran",
+                    "Italian": "Heatran",
+                    "Japanese": "\u30d2\u30fc\u30c9\u30e9\u30f3",
+                    "Korean": "\ud788\ub4dc\ub7f0",
+                    "Spanish": "Heatran"
+                },
+                "shiny": true,
+                "types": [
+                    "Fire",
+                    "Steel"
+                ],
+                "counter": {
+                    "Ground": 2.56,
+                    "Fighting": 1.6,
+                    "Water": 1.6
+                },
+                "weather": [
+                    "sunny",
+                    "snow"
+                ],
+                "cpRange": [
+                    2058,
+                    2145
+                ],
+                "cpRangeBoost": [
+                    2573,
+                    2681
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 2.665
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 1.699
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 1.459
+                    }
+                }
+            },
+            {
+                "id": "COBALION",
+                "form": "COBALION",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm638.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm638.s.icon.png"
+                },
+                "level": "lvl5",
+                "names": {
+                    "English": "Cobalion",
+                    "German": "Kobalium",
+                    "French": "Cobaltium",
+                    "Italian": "Cobalion",
+                    "Japanese": "\u30b3\u30d0\u30eb\u30aa\u30f3",
+                    "Korean": "\ucf54\ubc14\ub974\uc628",
+                    "Spanish": "Cobalion"
+                },
+                "shiny": true,
+                "types": [
+                    "Steel",
+                    "Fighting"
+                ],
+                "counter": {
+                    "Fighting": 1.6,
+                    "Fire": 1.6,
+                    "Ground": 1.6
+                },
+                "weather": [
+                    "cloudy",
+                    "snow"
+                ],
+                "cpRange": [
+                    1649,
+                    1727
+                ],
+                "cpRangeBoost": [
+                    2061,
+                    2159
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 3.445
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 2.381
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 2.013
+                    }
+                }
+            },
+            {
+                "id": "TERRAKION",
+                "form": "TERRAKION",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm639.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm639.s.icon.png"
+                },
+                "level": "lvl5",
+                "names": {
+                    "English": "Terrakion",
+                    "German": "Terrakium",
+                    "French": "Terrakium",
+                    "Italian": "Terrakion",
+                    "Japanese": "\u30c6\u30e9\u30ad\u30aa\u30f3",
+                    "Korean": "\ud14c\ub77c\ud0a4\uc628",
+                    "Spanish": "Terrakion"
+                },
+                "shiny": true,
+                "types": [
+                    "Rock",
+                    "Fighting"
+                ],
+                "counter": {
+                    "Fairy": 1.6,
+                    "Fighting": 1.6,
+                    "Grass": 1.6,
+                    "Ground": 1.6,
+                    "Psychic": 1.6,
+                    "Steel": 1.6,
+                    "Water": 1.6
+                },
+                "weather": [
+                    "partlycloudy_day",
+                    "cloudy"
+                ],
+                "cpRange": [
+                    2026,
+                    2113
+                ],
+                "cpRangeBoost": [
+                    2533,
+                    2641
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 2.821
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 1.806
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 1.522
+                    }
+                }
+            },
+            {
+                "id": "VIRIZION",
+                "form": "VIRIZION",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm640.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm640.s.icon.png"
+                },
+                "level": "lvl5",
+                "names": {
+                    "English": "Virizion",
+                    "German": "Viridium",
+                    "French": "Viridium",
+                    "Italian": "Virizion",
+                    "Japanese": "\u30d3\u30ea\u30b8\u30aa\u30f3",
+                    "Korean": "\ube44\ub9ac\ub514\uc628",
+                    "Spanish": "Virizion"
+                },
+                "shiny": true,
+                "types": [
+                    "Grass",
+                    "Fighting"
+                ],
+                "counter": {
+                    "Flying": 2.56,
+                    "Fairy": 1.6,
+                    "Fire": 1.6,
+                    "Ice": 1.6,
+                    "Poison": 1.6,
+                    "Psychic": 1.6
+                },
+                "weather": [
+                    "sunny",
+                    "cloudy"
+                ],
+                "cpRange": [
+                    1649,
+                    1727
+                ],
+                "cpRangeBoost": [
+                    2061,
+                    2159
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 2.401
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 1.582
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 1.377
+                    }
+                }
+            },
+            {
+                "id": "REGIELEKI",
+                "form": "REGIELEKI",
+                "costume": null,
+                "assets": {
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm894.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm894.s.icon.png"
+                },
+                "level": "lvl5",
+                "names": {
+                    "English": "Regieleki",
+                    "German": "Regieleki",
+                    "French": "Regieleki",
+                    "Italian": "Regieleki",
+                    "Japanese": "\u30ec\u30b8\u30a8\u30ec\u30ad",
+                    "Korean": "\ub808\uc9c0\uc5d0\ub808\ud0a4",
+                    "Spanish": "Regieleki"
+                },
+                "shiny": true,
+                "types": [
+                    "Electric"
+                ],
+                "counter": {
+                    "Ground": 1.6
+                },
+                "weather": [
+                    "rain"
+                ],
+                "cpRange": [
+                    1524,
+                    1602
+                ],
+                "cpRangeBoost": [
+                    1905,
+                    2002
+                ],
+                "battleResult": {
+                    "easy": {
+                        "name": "easy",
+                        "friendshipLevel": 0,
+                        "pokemonLevel": 20,
+                        "totalEstimator": 2.254
+                    },
+                    "normal": {
+                        "name": "normal",
+                        "friendshipLevel": 3,
+                        "pokemonLevel": 30,
+                        "totalEstimator": 1.553
+                    },
+                    "hard": {
+                        "name": "hard",
+                        "friendshipLevel": 4,
+                        "pokemonLevel": 40,
+                        "totalEstimator": 1.34
+                    }
+                }
+            },
             {
                 "id": "REGIDRAGO",
                 "form": "REGIDRAGO",
@@ -924,12 +1357,12 @@
         "German": {
             "svg": "/api/graphics/German/default.svg",
             "png": "/api/graphics/German/default.png",
-            "sha512": "fbd5332dbd1309a5ee811451bb0087557ccf408cecb1a853b1920646cefd7041ed44490e97c2bea04b39e4562acae29a654b6c352e62931f9a32fd81733ec0a2"
+            "sha512": "fabb2e081eb84e169cca5b53e04b5fc0d82e42afaa47f6be93f08a7e6464d1f25be61f4a8d7d756675537eb4e8e48a23d5e5c875a5b8faa27ab9e6fbd99faf58"
         },
         "English": {
             "svg": "/api/graphics/English/default.svg",
             "png": "/api/graphics/English/default.png",
-            "sha512": "8eac91c39ddebd2d8f903254ca2a9fb8565ddea36820af52fb5852362c426fbb133e4dbfedcc60b160613617e7a90e448051ae54d6dd40885229f5b8f6297134"
+            "sha512": "0d88102f7a041edab4f3ef9c29fff19c4a9a273eefb86a8d030d111bec1542119275778a8163bcc4422ed45550b5c4d62211ede02067c5f4ede4ad104d4f0582"
         }
     }
 }
