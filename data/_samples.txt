@@ -72,8 +72,8 @@
 {"parse":{"title":"Dynamax (GO)","pageid":319324,"text":"<div class=\"mw-content-ltr mw-parser-output\" lang=\"en\" dir=\"ltr\"><figure class=\"mw-halign-right\" typeof=\"mw:File/Thumb\"><a href=\"/wiki/File:GO_Dynamax_Kanto_Starters.jpg\" class=\"mw-file-description\"><img src=\"https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/300px-GO_Dynamax_Kanto_Starters.jpg\" decoding=\"async\" loading=\"lazy\" width=\"300\" height=\"169\" class=\"mw-file-element\" srcset=\"https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/450px-GO_Dynamax_Kanto_Starters.jpg 1.5x, https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/600px-GO_Dynamax_Kanto_Starters.jpg 2x\" data-file-width=\"1920\" data-file-height=\"1080\" /></a><figcaption>Promotional artwork of Dynamax from <a href=\"/wiki/Pok%C3%A9mon_GO\" title=\"Pokémon GO\">Pokémon GO</a></figcaption></figure>\n<p><b><a href=\"/wiki/Dynamax\" title=\"Dynamax\">Dynamax</a></b> is a temporary transformation that Pokémon can undergo. Dynamax was introduced to <a href=\"/wiki/Pok%C3%A9mon_GO\" title=\"Pokémon GO\">Pokémon GO</a> on September 4, 2024. Like in the <a href=\"/wiki/Core_series\" title=\"Core series\">core series</a>, Dynamax grants Pokémon tremendous strength and size and allows them to use powerful moves called <a href=\"/wiki/Max_Move_(GO)\" title=\"Max Move (GO)\">Max Moves</a>. Unlike the core series, only Pokémon caught
 === data/eggs_sd.json (18810 bytes)
 [{"name":"Bulbasaur","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm1.icon.png","canBeShiny":true,"combatPower":{"min":637,"max":637},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Charmander","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm4.icon.png","canBeShiny":true,"combatPower":{"min":560,"max":560},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Squirtle","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm7.icon.png","canBeShiny":true,"combatPower":{"min":540,"max":540},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Chikorita","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm152.icon.png","canBeShiny":true,"combatPower":{"min":534,"max":534},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Cyndaquil","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm155.icon.png","canBeShiny":true,"combatPower":{"min":560,"max":560},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Totodile","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm158.icon.png","canBeShiny":true,"combatPower":{"min":646,"max":646},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Tre
-=== data/events.json (58681 bytes)
-[{"eventID":"pokemon-champions-celebration-event-2026","name":"Pokémon Champions Celebration Event 2026","eventType":"event","heading":"Event","link":"https://leekduck.com/events/pokemon-champions-celebration-event-2026/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"max-mondays-2026-12-14","name":"Dynamax Eevee during Max Monday","eventType":"max-mondays","heading":"Max Mondays","link":"https://leekduck.com/events/max-mondays-2026-12-14/","image":"https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition","name":"Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations","eventType":"go-battle-league","heading":"GO Battle League","link":"https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/","image":"https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg","start":"2026-12-08T21:00:00.000Z","end":"2026-12-15T21:00:00.000Z","extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"mega-gengar-in-mega-raids-de
+=== data/events.json (57138 bytes)
+[{"eventID":"mega-gengar-in-mega-raids-december-2026","name":"Mega Gengar in Mega Raids","eventType":"raid-battles","heading":"Raid Battles","link":"https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/","image":"https://cdn.leekduck.com/assets/img/events/mega-default.jpg","start":null,"end":null,"extraData":{"raidbattles":{"bosses":[{"name":"Mega Gengar","image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51.png","canBeShiny":true}],"shinies":[{"name":"Gengar","image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_00_shiny.png"},{"name":"Mega Gengar","image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51_shiny.png"}]},"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"pokemon-champions-celebration-5-star-raid-battles-december-2026","name":"Pokémon Champions Celebration 5-star Raid Battles","eventType":"raid-battles","heading":"Raid Battles","link":"https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/","image":"https://cdn.leekduck.com/assets/img/events/events-default-img.jpg","start":null,"end":null,"extraData":{"raidbattles":{"bosses":[{"name":"Latias","image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png","canBeShiny":true},{"name":"Latios","image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png","canBeShiny":true},{"name":"Heatran","image":"https://cdn.leekduck.com/assets
 === data/evolutions.json (178237 bytes)
 [
     {
@@ -338,7 +338,7 @@
   },
   {
    "id":
-=== data/pokedex.json (14966658 bytes)
+=== data/pokedex.json (14968629 bytes)
 [
     {
         "id": "BULBASAUR",
@@ -478,52 +478,52 @@
         "id": 384,
         "name": "Rayquaza",
        
-=== data/raidboss.json (50661 bytes)
+=== data/raidboss.json (35828 bytes)
 {
     "currentList": {
         "mega": [
             {
-                "id": "GENGAR",
-                "form": "GENGAR_MEGA",
+                "id": "SKARMORY",
+                "form": "SKARMORY_MEGA",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.fMEGA.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm94.fMEGA.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm227.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm227.s.icon.png"
                 },
                 "level": "mega",
                 "names": {
-                    "English": "Mega Gengar",
-                    "German": "Mega-Gengar",
-                    "French": "M\u00e9ga-Ectoplasma",
-                    "Italian": "MegaGengar",
-                    "Japanese": "\u30e1\u30ac\u30b2\u30f3\u30ac\u30fc",
-                    "Korean": "\uba54\uac00\ud32c\ud140",
-                    "Spanish": "Mega-Gengar"
+                    "English": "Mega Skarmory",
+                    "German": "Mega-Panzaeron",
+                    "French": "M\u00e9ga-Airmure",
+                    "Italian": "MegaSkarmory",
+                    "Japanese": "\u30e1\u30ac\u30a8\u30a2\u30fc\u30e0\u30c9",
+                    "Korean": "\uba54\uac00\ubb34\uc7a5\uc870",
+                    "Spanish": "Mega-Skarmory"
                 },
                 "shiny": true,
                 "types": [
-                    "Ghost",
-                    "Poison"
+                    "Steel",
+                    "Flying"
                 ],
                 "counter": {
-                    "Dark": 1.6,
-                    "Ghost": 1.6,
-                    "Ground": 1.6,
-                    "Psychic": 1.6
+                    "Electric": 1.6,
+                    "Fire": 1.6
                 },
                 "weather": [
-                    "cloudy",
-                    "fog"
+                    "windy",
+                    "snow"
                 ],
                 "cpRange": [
-                    1566,
-                    1644
+                    1139,
+                    1204
                 ],
                 "cpRangeBoost": [
-                    1958,
-                   
-=== data/raids_sd.json (11128 bytes)
-[{"name":"Sableye","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"dark","image":"https://leekduck.com/assets/img/types/dark.png"},{"name":"ghost","image":"https://leekduck.com/assets/img/types/ghost.png"}],"combatPower":{"normal":{"min":789,"max":843},"boosted":{"min":986,"max":1054}},"boostedWeather":[{"name":"fog","image":"https://leekduck.com/assets/img/weather/foggy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.icon.png"},{"name":"Meditite","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"fighting","image":"https://leekduck.com/assets/img/types/fighting.png"},{"name":"psychic","image":"https://leekduck.com/assets/img/types/psychic.png"}],"combatPower":{"normal":{"min":359,"max":396},"boosted":{"min":449,"max":495}},"boostedWeather":[{"name":"cloudy","image":"https://leekduck.com/assets/img/weather/cloudy.png"},{"name":"windy","image":"https://leekduck.com/assets/img/weather/windy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm307.icon.png"},{"name":"Timburr","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"fighting","image":"https://leekduck.com/assets/img/types/fighting.png"}],"combatPower":{"normal":{"min":699,"max":751},"boosted":{"min":874,"max":939}},"boostedWeather":[{"name":"cloudy","image":"https://leekduck.com/assets/img/weather/cloudy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm532.icon.png"},{"name":"Yamask","tier":"1-Star Raids","canBeShiny":true,"types":[{"name
+                    1424,
+                    1506
+                ],
+                "battleResult":
+=== data/raids_sd.json (8506 bytes)
+[{"name":"Hisuian Growlithe","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"fire","image":"https://leekduck.com/assets/img/types/fire.png"},{"name":"rock","image":"https://leekduck.com/assets/img/types/rock.png"}],"combatPower":{"normal":{"min":703,"max":755},"boosted":{"min":879,"max":944}},"boostedWeather":[{"name":"sunny","image":"https://leekduck.com/assets/img/weather/sunny.png"},{"name":"partly cloudy","image":"https://leekduck.com/assets/img/weather/partlycloudy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png"},{"name":"Bronzor","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"steel","image":"https://leekduck.com/assets/img/types/steel.png"},{"name":"psychic","image":"https://leekduck.com/assets/img/types/psychic.png"}],"combatPower":{"normal":{"min":305,"max":344},"boosted":{"min":381,"max":430}},"boostedWeather":[{"name":"snow","image":"https://leekduck.com/assets/img/weather/snowy.png"},{"name":"windy","image":"https://leekduck.com/assets/img/weather/windy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png"},{"name":"Helioptile","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"electric","image":"https://leekduck.com/assets/img/types/electric.png"},{"name":"normal","image":"https://leekduck.com/assets/img/types/normal.png"}],"combatPower":{"normal":{"min":489,"max":533},"boosted":{"min":612,"max":666}},"boostedWeather":[{"name":"rainy","image":"https://leekduck.com/ass
 === data/released.json (61247 bytes)
 {
     "1": {
