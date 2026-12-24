@@ -2,125 +2,126 @@
     "currentList": {
         "mega": [
             {
-                "id": "SKARMORY",
-                "form": "SKARMORY_MEGA",
+                "id": "GLALIE",
+                "form": "GLALIE_MEGA",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm227.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm227.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm362.fMEGA.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm362.fMEGA.s.icon.png"
                 },
                 "level": "mega",
                 "names": {
-                    "English": "Mega Skarmory",
-                    "German": "Mega-Panzaeron",
-                    "French": "M\u00e9ga-Airmure",
-                    "Italian": "MegaSkarmory",
-                    "Japanese": "\u30e1\u30ac\u30a8\u30a2\u30fc\u30e0\u30c9",
-                    "Korean": "\uba54\uac00\ubb34\uc7a5\uc870",
-                    "Spanish": "Mega-Skarmory"
+                    "English": "Mega Glalie",
+                    "German": "Mega-Firnontor",
+                    "French": "M\u00e9ga-Oniglali",
+                    "Italian": "MegaGlalie",
+                    "Japanese": "\u30e1\u30ac\u30aa\u30cb\u30b4\u30fc\u30ea",
+                    "Korean": "\uba54\uac00\uc5bc\uc74c\uadc0\uc2e0",
+                    "Spanish": "Mega-Glalie"
                 },
                 "shiny": true,
                 "types": [
-                    "Steel",
-                    "Flying"
+                    "Ice"
                 ],
                 "counter": {
-                    "Electric": 1.6,
-                    "Fire": 1.6
+                    "Fighting": 1.6,
+                    "Fire": 1.6,
+                    "Rock": 1.6,
+                    "Steel": 1.6
                 },
                 "weather": [
-                    "windy",
                     "snow"
                 ],
                 "cpRange": [
-                    1139,
-                    1204
+                    1138,
+                    1203
                 ],
                 "cpRangeBoost": [
-                    1424,
-                    1506
+                    1423,
+                    1504
                 ],
                 "battleResult": {
                     "easy": {
                         "name": "easy",
                         "friendshipLevel": 0,
                         "pokemonLevel": 20,
-                        "totalEstimator": 0.7724
+                        "totalEstimator": 0.781
                     },
                     "normal": {
                         "name": "normal",
                         "friendshipLevel": 3,
                         "pokemonLevel": 30,
-                        "totalEstimator": 0.5848
+                        "totalEstimator": 0.5822
                     },
                     "hard": {
                         "name": "hard",
                         "friendshipLevel": 4,
                         "pokemonLevel": 40,
-                        "totalEstimator": 0.5221
+                        "totalEstimator": 0.519
                     }
                 }
             }
         ],
         "lvl5": [
             {
-                "id": "HO_OH",
-                "form": "HO_OH",
+                "id": "LUGIA",
+                "form": "LUGIA",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm250.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm250.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm249.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm249.s.icon.png"
                 },
                 "level": "lvl5",
                 "names": {
-                    "English": "Ho-Oh",
-                    "German": "Ho-Oh",
-                    "French": "Ho-Oh",
-                    "Italian": "Ho-Oh",
-                    "Japanese": "\u30db\u30a6\u30aa\u30a6",
-                    "Korean": "\uce60\uc0c9\uc870",
-                    "Spanish": "Ho-Oh"
+                    "English": "Lugia",
+                    "German": "Lugia",
+                    "French": "Lugia",
+                    "Italian": "Lugia",
+                    "Japanese": "\u30eb\u30ae\u30a2",
+                    "Korean": "\ub8e8\uae30\uc544",
+                    "Spanish": "Lugia"
                 },
                 "shiny": true,
                 "types": [
-                    "Fire",
+                    "Psychic",
                     "Flying"
                 ],
                 "counter": {
-                    "Rock": 2.56,
+                    "Dark": 1.6,
                     "Electric": 1.6,
-                    "Water": 1.6
+                    "Ghost": 1.6,
+                    "Ice": 1.6,
+                    "Rock": 1.6
                 },
                 "weather": [
-                    "sunny",
                     "windy"
                 ],
                 "cpRange": [
-                    2119,
-                    2207
+                    2028,
+                    2115
                 ],
                 "cpRangeBoost": [
-                    2649,
-                    2759
+                    2535,
+                    2645
                 ],
                 "battleResult": {
                     "easy": {
                         "name": "easy",
                         "friendshipLevel": 0,
                         "pokemonLevel": 20,
-                        "totalEstimator": 1.284
+                        "totalEstimator": 1.287
                     },
                     "normal": {
                         "name": "normal",
                         "friendshipLevel": 3,
                         "pokemonLevel": 30,
-                        "totalEstimator": 0.9677
+                        "totalEstimator": 0.9673
                     },
                     "hard": {
                         "name": "hard",
                         "friendshipLevel": 4,
                         "pokemonLevel": 40,
-                        "totalEstimator": 0.859
+                        "totalEstimator": 0.8596
                     }
                 }
             }
@@ -984,12 +985,12 @@
         "German": {
             "svg": "/api/graphics/German/default.svg",
             "png": "/api/graphics/German/default.png",
-            "sha512": "8960000c83ed1362e5100513a1cb685bac89eae98d868e81274825cb8ab983c7561f199c11c7d7ae8d1eac67016349b5819c64f84676105215385034314dd558"
+            "sha512": "d9a6ae49874cb6dc265854fbbb1ed2c855f29b8256fb9af8b34c228031e9bbf56dd059dcda802c809948c3e7ec137fb866cf45f812bb7ac7b91ec226e5c7d3ac"
         },
         "English": {
             "svg": "/api/graphics/English/default.svg",
             "png": "/api/graphics/English/default.png",
-            "sha512": "1c17bc12ece88aaa479b52d317c1ec213b94bdb25e079a09e486d52c8e958101671964986a404f1b5fe02642ee8e2b80972d9d2fa6c55828d08fc84f94fbd309"
+            "sha512": "3acf93cec7cfebc38d54c78007de86c71eb8e7deafbc82bdf31e2291cda3ddcdc0292c9d92570da4ecc359559a95420038e24295bc004b318b4b91735a52c342"
         }
     }
 }
