@@ -391,7 +391,7 @@
                 "energy": 5,
                 "durationMs
 === data/pvp.json (146388 bytes)
-{"t":"2026-12-24 17:14:30","m":["Vine Whip","Power Whip","Seed Bomb","Sludge Bomb","Frenzy Plant","Sludge","Ember","Fire Punch","Return","Blast Burn","Air Cutter","Dragon Breath","Waterfall","Aqua Jet","Ice Beam","Bite","Hydro Cannon","Skull Bash","Rollout","Confusion","Bug Buzz","Signal Beam","Infestation","X-Scissor","Drill Run","Wing Attack","Twister","Gust","Brave Bird","Quick Attack","Dig","Hyper Fang","Crunch","Peck","Drill Peck","Acid","Brutal Swing","Wrap","Volt Switch","Volt Tackle","Trailblaze","Psyshock","Scratch","Sand Tomb","Rock Slide","Powder Snow","Night Slash","Gyro Ball","Sand Attack","Rock Tomb","Bulldoze","Ice Punch","Poison Sting","Poison Fang","Thunderbolt","Mud Slap","Earth Power","Avalanche","Zen Headbutt","Moonblast","Disarming Voice","Fairy Wind","Mystical Fire","Weather Ball (Fire)","Energy Ball","Weather Ball (Ice)","Chilling Water","Charm","Icy Wind","Swift","Shadow Ball","Petal Blizzard","Fury Cutter","Cross Poison","Silver Wind","Sucker Punch","Mud Bomb","Stone Edge","Iron Head","Power Gem","Foul Play","Play Rough","Cross Chop","Liquidation","Synchronoise","Karate Chop","Brick Break","Rage Fist","Flame Wheel","Body Slam","Flamethrower","Wild Charge","Psychic Fangs","Snarl","Bubble","Scald","Mud Shot","Dynamic Punch","Counter","Dazzling Gleam","Psycho Cut","Leaf Blade","Water Pulse","Payback","Tackle","Earthquake","Stomp","Incinerate","Surf","Drain Punch","Magnet Bomb","Discharge","Water Gun","Aqua Tail","Ice Shard","Poison Jab","Thunder Punch","
+{"t":"2026-12-29 16:04:49","m":["Vine Whip","Power Whip","Seed Bomb","Sludge Bomb","Frenzy Plant","Sludge","Ember","Fire Punch","Return","Blast Burn","Air Cutter","Dragon Breath","Waterfall","Aqua Jet","Ice Beam","Bite","Hydro Cannon","Skull Bash","Rollout","Confusion","Bug Buzz","Signal Beam","Infestation","X-Scissor","Drill Run","Wing Attack","Twister","Gust","Brave Bird","Quick Attack","Dig","Hyper Fang","Crunch","Peck","Drill Peck","Acid","Brutal Swing","Wrap","Volt Switch","Volt Tackle","Trailblaze","Psyshock","Scratch","Sand Tomb","Rock Slide","Powder Snow","Night Slash","Gyro Ball","Sand Attack","Rock Tomb","Bulldoze","Ice Punch","Poison Sting","Poison Fang","Thunderbolt","Mud Slap","Earth Power","Avalanche","Zen Headbutt","Moonblast","Disarming Voice","Fairy Wind","Mystical Fire","Weather Ball (Fire)","Energy Ball","Weather Ball (Ice)","Chilling Water","Charm","Icy Wind","Swift","Shadow Ball","Petal Blizzard","Fury Cutter","Cross Poison","Silver Wind","Sucker Punch","Mud Bomb","Stone Edge","Iron Head","Power Gem","Foul Play","Play Rough","Cross Chop","Liquidation","Synchronoise","Karate Chop","Brick Break","Rage Fist","Flame Wheel","Body Slam","Flamethrower","Wild Charge","Psychic Fangs","Snarl","Bubble","Scald","Mud Shot","Dynamic Punch","Counter","Dazzling Gleam","Psycho Cut","Leaf Blade","Water Pulse","Payback","Tackle","Earthquake","Stomp","Incinerate","Surf","Drain Punch","Magnet Bomb","Discharge","Water Gun","Aqua Tail","Ice Shard","Poison Jab","Thunder Punch","
 === data/raid_exclusive.json (3328 bytes)
 {
     "144": {
@@ -478,7 +478,7 @@
         "id": 384,
         "name": "Rayquaza",
        
-=== data/raidboss.json (20238 bytes)
+=== data/raidboss.json (33269 bytes)
 {
     "currentList": {
         "mega": [
