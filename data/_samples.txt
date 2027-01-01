@@ -72,8 +72,8 @@
 {"parse":{"title":"Dynamax (GO)","pageid":319324,"text":"<div class=\"mw-content-ltr mw-parser-output\" lang=\"en\" dir=\"ltr\"><figure class=\"mw-halign-right\" typeof=\"mw:File/Thumb\"><a href=\"/wiki/File:GO_Dynamax_Kanto_Starters.jpg\" class=\"mw-file-description\"><img src=\"https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/300px-GO_Dynamax_Kanto_Starters.jpg\" decoding=\"async\" loading=\"lazy\" width=\"300\" height=\"169\" class=\"mw-file-element\" srcset=\"https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/450px-GO_Dynamax_Kanto_Starters.jpg 1.5x, https://archives.bulbagarden.net/media/upload/thumb/3/38/GO_Dynamax_Kanto_Starters.jpg/600px-GO_Dynamax_Kanto_Starters.jpg 2x\" data-file-width=\"1920\" data-file-height=\"1080\" /></a><figcaption>Promotional artwork of Dynamax from <a href=\"/wiki/Pok%C3%A9mon_GO\" title=\"Pokémon GO\">Pokémon GO</a></figcaption></figure>\n<p><b><a href=\"/wiki/Dynamax\" title=\"Dynamax\">Dynamax</a></b> is a temporary transformation that Pokémon can undergo. Dynamax was introduced to <a href=\"/wiki/Pok%C3%A9mon_GO\" title=\"Pokémon GO\">Pokémon GO</a> on September 4, 2024. Like in the <a href=\"/wiki/Core_series\" title=\"Core series\">core series</a>, Dynamax grants Pokémon tremendous strength and size and allows them to use powerful moves called <a href=\"/wiki/Max_Move_(GO)\" title=\"Max Move (GO)\">Max Moves</a>. Unlike the core series, only Pokémon caught
 === data/eggs_sd.json (18810 bytes)
 [{"name":"Bulbasaur","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm1.icon.png","canBeShiny":true,"combatPower":{"min":637,"max":637},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Charmander","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm4.icon.png","canBeShiny":true,"combatPower":{"min":560,"max":560},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Squirtle","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm7.icon.png","canBeShiny":true,"combatPower":{"min":540,"max":540},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Chikorita","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm152.icon.png","canBeShiny":true,"combatPower":{"min":534,"max":534},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Cyndaquil","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm155.icon.png","canBeShiny":true,"combatPower":{"min":560,"max":560},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Totodile","eggType":"1 km","isAdventureSync":false,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm158.icon.png","canBeShiny":true,"combatPower":{"min":646,"max":646},"isRegional":false,"isGiftExchange":false,"rarity":4},{"name":"Tre
-=== data/events.json (47647 bytes)
-[{"eventID":"winter-holiday-2026","name":"Winter Holiday 2026","eventType":"event","heading":"Event","link":"https://leekduck.com/events/winter-holiday-2026/","image":"https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"holiday-gift-timed-research","name":"Holiday Gift Timed Research","eventType":"timed-research","heading":"Timed Research","link":"https://leekduck.com/events/holiday-gift-timed-research/","image":"https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"max-mondays-2026-12-28","name":"Dynamax Magikarp during Max Monday","eventType":"max-mondays","heading":"Max Mondays","link":"https://leekduck.com/events/max-mondays-2026-12-28/","image":"https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition","name":"Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations","eventType":"go-battle-league","heading":"GO Battle League","link":"https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-
+=== data/events.json (44408 bytes)
+[{"eventID":"raidhour20261230","name":"Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour","eventType":"raid-hour","heading":"Raid Hour","link":"https://leekduck.com/events/raidhour20261230/","image":"https://cdn.leekduck.com/assets/img/events/raidhour.jpg","start":null,"end":null,"extraData":{"generic":{"hasSpawns":false,"hasFieldResearchTasks":false}}},{"eventID":"pokemonspotlighthour2026-12-31","name":"Plusle and Minun Spotlight Hour","eventType":"pokemon-spotlight-hour","heading":"Pokémon Spotlight Hour","link":"https://leekduck.com/events/pokemonspotlighthour2026-12-31/","image":"https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg","start":"2026-12-31T18:00:00.000","end":"2026-12-31T19:00:00.000","extraData":{"spotlight":{"name":"Plusle","canBeShiny":true,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png","bonus":"2× Catch Candy","list":[{"name":"Plusle","canBeShiny":true,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png"},{"name":"Minun","canBeShiny":true,"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png"}]},"generic":{"hasSpawns":true,"hasFieldResearchTasks":false}}},{"eventID":"duolingo-timed-research-2026","name":"Pokémon GO and Duolingo Timed Research","eventType":"timed-research","heading":"Timed Research","link":"https://leekduck.com/events/duolingo-timed-research-2026/","image":"https://cdn.leekduck.com/ass
 === data/evolutions.json (178237 bytes)
 [
     {
@@ -391,7 +391,7 @@
                 "energy": 5,
                 "durationMs
 === data/pvp.json (146388 bytes)
-{"t":"2026-12-29 16:04:49","m":["Vine Whip","Power Whip","Seed Bomb","Sludge Bomb","Frenzy Plant","Sludge","Ember","Fire Punch","Return","Blast Burn","Air Cutter","Dragon Breath","Waterfall","Aqua Jet","Ice Beam","Bite","Hydro Cannon","Skull Bash","Rollout","Confusion","Bug Buzz","Signal Beam","Infestation","X-Scissor","Drill Run","Wing Attack","Twister","Gust","Brave Bird","Quick Attack","Dig","Hyper Fang","Crunch","Peck","Drill Peck","Acid","Brutal Swing","Wrap","Volt Switch","Volt Tackle","Trailblaze","Psyshock","Scratch","Sand Tomb","Rock Slide","Powder Snow","Night Slash","Gyro Ball","Sand Attack","Rock Tomb","Bulldoze","Ice Punch","Poison Sting","Poison Fang","Thunderbolt","Mud Slap","Earth Power","Avalanche","Zen Headbutt","Moonblast","Disarming Voice","Fairy Wind","Mystical Fire","Weather Ball (Fire)","Energy Ball","Weather Ball (Ice)","Chilling Water","Charm","Icy Wind","Swift","Shadow Ball","Petal Blizzard","Fury Cutter","Cross Poison","Silver Wind","Sucker Punch","Mud Bomb","Stone Edge","Iron Head","Power Gem","Foul Play","Play Rough","Cross Chop","Liquidation","Synchronoise","Karate Chop","Brick Break","Rage Fist","Flame Wheel","Body Slam","Flamethrower","Wild Charge","Psychic Fangs","Snarl","Bubble","Scald","Mud Shot","Dynamic Punch","Counter","Dazzling Gleam","Psycho Cut","Leaf Blade","Water Pulse","Payback","Tackle","Earthquake","Stomp","Incinerate","Surf","Drain Punch","Magnet Bomb","Discharge","Water Gun","Aqua Tail","Ice Shard","Poison Jab","Thunder Punch","
+{"t":"2026-12-31 00:39:03","m":["Vine Whip","Power Whip","Seed Bomb","Sludge Bomb","Frenzy Plant","Sludge","Ember","Fire Punch","Return","Blast Burn","Air Cutter","Dragon Breath","Waterfall","Aqua Jet","Ice Beam","Bite","Hydro Cannon","Skull Bash","Rollout","Confusion","Bug Buzz","Signal Beam","Infestation","X-Scissor","Drill Run","Wing Attack","Twister","Gust","Brave Bird","Quick Attack","Dig","Hyper Fang","Crunch","Peck","Drill Peck","Acid","Brutal Swing","Wrap","Volt Switch","Volt Tackle","Trailblaze","Psyshock","Scratch","Sand Tomb","Rock Slide","Powder Snow","Night Slash","Gyro Ball","Sand Attack","Rock Tomb","Bulldoze","Ice Punch","Poison Sting","Poison Fang","Thunderbolt","Mud Slap","Earth Power","Avalanche","Zen Headbutt","Moonblast","Disarming Voice","Fairy Wind","Mystical Fire","Weather Ball (Fire)","Energy Ball","Weather Ball (Ice)","Chilling Water","Charm","Icy Wind","Swift","Shadow Ball","Petal Blizzard","Fury Cutter","Cross Poison","Silver Wind","Sucker Punch","Mud Bomb","Stone Edge","Iron Head","Power Gem","Foul Play","Play Rough","Cross Chop","Liquidation","Synchronoise","Karate Chop","Brick Break","Rage Fist","Flame Wheel","Body Slam","Flamethrower","Wild Charge","Psychic Fangs","Snarl","Bubble","Scald","Mud Shot","Dynamic Punch","Counter","Dazzling Gleam","Psycho Cut","Leaf Blade","Water Pulse","Payback","Tackle","Earthquake","Stomp","Incinerate","Surf","Drain Punch","Magnet Bomb","Discharge","Water Gun","Aqua Tail","Ice Shard","Poison Jab","Thunder Punch","
 === data/raid_exclusive.json (3328 bytes)
 {
     "144": {
@@ -478,51 +478,51 @@
         "id": 384,
         "name": "Rayquaza",
        
-=== data/raidboss.json (33269 bytes)
+=== data/raidboss.json (38455 bytes)
 {
     "currentList": {
         "mega": [
             {
-                "id": "GLALIE",
-                "form": "GLALIE_MEGA",
+                "id": "FALINKS",
+                "form": "FALINKS_MEGA",
                 "costume": null,
                 "assets": {
-                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm362.fMEGA.icon.png",
-                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm362.fMEGA.s.icon.png"
+                    "image": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm870.icon.png",
+                    "shinyImage": "https://raw.githubusercontent.com/pokemon-go-api/assets/main/Pokemon/pm870.s.icon.png"
                 },
                 "level": "mega",
                 "names": {
-                    "English": "Mega Glalie",
-                    "German": "Mega-Firnontor",
-                    "French": "M\u00e9ga-Oniglali",
-                    "Italian": "MegaGlalie",
-                    "Japanese": "\u30e1\u30ac\u30aa\u30cb\u30b4\u30fc\u30ea",
-                    "Korean": "\uba54\uac00\uc5bc\uc74c\uadc0\uc2e0",
-                    "Spanish": "Mega-Glalie"
+                    "English": "Mega Falinks",
+                    "German": "Mega-Legios",
+                    "French": "M\u00e9ga-Hexadron",
+                    "Italian": "MegaFalinks",
+                    "Japanese": "\u30e1\u30ac\u30bf\u30a4\u30ec\u30fc\u30c4",
+                    "Korean": "\uba54\uac00\ub300\uc5ec\ub974",
+                    "Spanish": "Mega-Falinks"
                 },
-                "shiny": true,
+                "shiny": false,
                 "types": [
-                    "Ice"
+                    "Fighting"
                 ],
                 "counter": {
-                    "Fighting": 1.6,
-                    "Fire": 1.6,
-                    "Rock": 1.6,
-                    "Steel": 1.6
+                    "Fairy": 1.6,
+                    "Flying": 1.6,
+                    "Psychic": 1.6
                 },
                 "weather": [
-                    "snow"
+                    "cloudy"
                 ],
                 "cpRange": [
-                    1138,
-                    1203
+                    1278,
+                    1347
                 ],
                 "cpRangeBoost": [
-                    1423,
-                    1504
+                    1598,
+                    1683
                 ],
-                
-=== data/raids_sd.json (7337 bytes)
+                "battleResult": {
+                    "e
+=== data/raids_sd.json (8783 bytes)
 [{"name":"Party Top Hat Pikachu","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"electric","image":"https://leekduck.com/assets/img/types/electric.png"}],"combatPower":{"normal":{"min":493,"max":536},"boosted":{"min":616,"max":670}},"boostedWeather":[{"name":"rainy","image":"https://leekduck.com/assets/img/weather/rainy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png"},{"name":"Jigglypuff wearing a ribbon","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"normal","image":"https://leekduck.com/assets/img/types/normal.png"},{"name":"fairy","image":"https://leekduck.com/assets/img/types/fairy.png"}],"combatPower":{"normal":{"min":370,"max":413},"boosted":{"min":463,"max":517}},"boostedWeather":[{"name":"partly cloudy","image":"https://leekduck.com/assets/img/weather/partlycloudy.png"},{"name":"cloudy","image":"https://leekduck.com/assets/img/weather/cloudy.png"}],"image":"https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png"},{"name":"Hoothoot wearing a New Year's outfit","tier":"1-Star Raids","canBeShiny":true,"types":[{"name":"normal","image":"https://leekduck.com/assets/img/types/normal.png"},{"name":"flying","image":"https://leekduck.com/assets/img/types/flying.png"}],"combatPower":{"normal":{"min":349,"max":387},"boosted":{"min":436,"max":484}},"boostedWeather":[{"name":"partly cloudy","image":"https://leekduck.com/assets/img/weather/partlycloudy.png"},{"name":"windy","image":"https://
 === data/released.json (61247 bytes)
 {
